@@ -1,0 +1,1219 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Vladimir Gama Batista",
+      "email": "vladimir.gama2002@gmail.com",
+      "password": "$2b$10$eWE0scHuOEvNXMBqvvdCou5LJyzQ6NDZmVgmE704As4DRXkrGfzq6",
+      "created_at": "2025-10-31T11:29:59.139Z"
+    },
+    {
+      "id": 2,
+      "name": "Vladimir Gama Batista",
+      "email": "vladimirgama10@hotmail.com",
+      "password": "$2b$10$TI0s1OTKbb3iOK8qsuUGU.lVYjuJFd.S4WWPxaDcu6tspJmoqgjsu",
+      "created_at": "2025-12-01T18:37:38.449Z"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Jordan 1 Retro Low OG SP",
+      "description": "O Jordan 1 Retro Low OG SP Travis Scott Medium Olive, lançado em 28 de setembro de 2024 por US$150, traz o icônico swoosh invertido e mistura verde oliva, preto e sail em um design de couro e camurça premium. A colaboração entre Travis Scott e Jordan Brand mantém seu impacto na cultura sneaker, unindo estilo retrô e streetwear moderno",
+      "current_price": 2340.59,
+      "image_url": "https://images.soleretriever.com/sb/products/-1759974587198.webp?width=740&quality=75&fit=contain",
+      "brand": "Nike",
+      "created_at": "2025-10-08T00:20:55.300Z"
+    },
+    {
+      "id": 2,
+      "name": "Adidas Yeezy Boost 350 V2",
+      "description": "Lançado em fevereiro de 2017 por US$220, o adidas Yeezy Boost 350 V2 Zebra é um dos modelos mais icônicos da linha Yeezy. Possui cabedal Primeknit preto e branco com listras e o texto vermelho “SPLY-350”, além da entressola Boost, que garante conforto e amortecimento.",
+      "current_price": 680.18,
+      "image_url": "https://lksneakers.com.br/cdn/shop/products/tenis-yeezy-boost-350-v2-zebra-branco-598900.jpg?v=1710449807&width=713",
+      "brand": "Adidas",
+      "created_at": "2025-10-08T00:20:55.300Z"
+    },
+    {
+      "id": 3,
+      "name": "Nike Dunk Low",
+      "description": "O Nike Dunk Low Off-White x Futura UNC combina o estilo de Virgil Abloh com a arte de Futura, trazendo tons de azul e branco inspirados na University of North Carolina. O tênis se destaca pelos cadarços duplos em laranja, detalhes gráficos únicos e design limitado, sendo uma peça rara e muito valorizada entre colecionadores.",
+      "current_price": 16477.19,
+      "image_url": "https://image.goat.com/transform/v1/attachments/product_template_additional_pictures/images/094/896/354/original/743330_01.jpg.jpeg?width=750",
+      "brand": "Nike",
+      "created_at": "2025-10-08T00:20:55.300Z"
+    },
+    {
+      "id": 4,
+      "name": "Jordan 1 Retro Low",
+      "description": "O Jordan 1 Retro Low Dior, lançado em abril de 2020 por US$2.000, marcou a primeira colaboração entre a Jordan Brand e a Dior. Produzido na Itália com materiais premium, traz cabedal em branco e cinza, swoosh com monograma Dior, solado translúcido e detalhes luxuosos. Apenas 4.700 pares foram lançados, tornando-o extremamente exclusivo.",
+      "current_price": 33813.83,
+      "image_url": "https://dcdn-us.mitiendanube.com/stores/002/008/453/products/1-611-d2e1bb4dbd706550b216426349989448-640-0.webp",
+      "brand": "Nike",
+      "created_at": "2025-10-08T00:20:55.300Z"
+    },
+    {
+      "id": 5,
+      "name": "Jordan 1 Retro High",
+      "description": "O Off-White x Air Jordan 1 Retro High OG “The 10”, lançado em 2017 por US$190, marcou a primeira parceria entre Virgil Abloh e a Jordan Brand. Inspirado nas cores originais de Chicago, o modelo traz um design desconstruído com Swoosh deslocado, inscrições “AIR” e “SHOELACES”, além de detalhes únicos como o número “85” no colarinho. Extremamente limitado, tornou-se um dos tênis mais icônicos e cobiçados da história dos sneakers.",
+      "current_price": 15770.65,
+      "image_url": "https://streetbear.com.br/wp-content/uploads/2022/11/d80edc4e.jpg",
+      "brand": "Nike",
+      "created_at": "2025-10-08T00:20:55.300Z"
+    },
+    {
+      "id": 6,
+      "name": "Converse Chuck Taylor All Star 70 Hi",
+      "description": "O Converse Chuck Taylor All-Star 70s Hi Comme des Garçons PLAY Black, lançado em março de 2019 por US$125, é fruto da colaboração entre Rei Kawakubo (Comme des Garçons) e Converse. Inspirado no estilo clássico dos anos 70, o modelo traz cano alto, cabedal preto, cadarços e sola brancos, além do icônico logo do coração com olhos criado por Filip Pagowski — símbolo marcante da linha CDG PLAY",
+      "current_price": 1576.54,
+      "image_url": "https://lksneakers.com.br/cdn/shop/files/tenis-converse-chuck-70-high-x-comme-des-garcons-play-preto-lk-sneakers-150204c-150747.jpg?v=1725697991",
+      "brand": "Converse",
+      "created_at": "2025-10-08T00:20:55.300Z"
+    }
+  ],
+  "priceHistory": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "price": 1304.9020026436133,
+      "recorded_at": "2025-09-08T00:20:55.300Z"
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "price": 1312.51967888571,
+      "recorded_at": "2025-09-09T00:20:55.301Z"
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "price": 1227.8586573656648,
+      "recorded_at": "2025-09-10T00:20:55.301Z"
+    },
+    {
+      "id": 4,
+      "product_id": 1,
+      "price": 1222.8686393000507,
+      "recorded_at": "2025-09-11T00:20:55.301Z"
+    },
+    {
+      "id": 5,
+      "product_id": 1,
+      "price": 1224.6301579522483,
+      "recorded_at": "2025-09-12T00:20:55.301Z"
+    },
+    {
+      "id": 6,
+      "product_id": 1,
+      "price": 1361.2311212764384,
+      "recorded_at": "2025-09-13T00:20:55.301Z"
+    },
+    {
+      "id": 7,
+      "product_id": 1,
+      "price": 1379.9575993340477,
+      "recorded_at": "2025-09-14T00:20:55.301Z"
+    },
+    {
+      "id": 8,
+      "product_id": 1,
+      "price": 1289.5966988392524,
+      "recorded_at": "2025-09-15T00:20:55.301Z"
+    },
+    {
+      "id": 9,
+      "product_id": 1,
+      "price": 1333.3847955016338,
+      "recorded_at": "2025-09-16T00:20:55.301Z"
+    },
+    {
+      "id": 10,
+      "product_id": 1,
+      "price": 1241.2154077179757,
+      "recorded_at": "2025-09-17T00:20:55.301Z"
+    },
+    {
+      "id": 11,
+      "product_id": 1,
+      "price": 1264.347347423585,
+      "recorded_at": "2025-09-18T00:20:55.301Z"
+    },
+    {
+      "id": 12,
+      "product_id": 1,
+      "price": 1352.2328188920433,
+      "recorded_at": "2025-09-19T00:20:55.301Z"
+    },
+    {
+      "id": 13,
+      "product_id": 1,
+      "price": 1268.438132941258,
+      "recorded_at": "2025-09-20T00:20:55.301Z"
+    },
+    {
+      "id": 14,
+      "product_id": 1,
+      "price": 1220.4371483301595,
+      "recorded_at": "2025-09-21T00:20:55.301Z"
+    },
+    {
+      "id": 15,
+      "product_id": 1,
+      "price": 1279.0098840739552,
+      "recorded_at": "2025-09-22T00:20:55.301Z"
+    },
+    {
+      "id": 16,
+      "product_id": 1,
+      "price": 1235.1201509881273,
+      "recorded_at": "2025-09-23T00:20:55.301Z"
+    },
+    {
+      "id": 17,
+      "product_id": 1,
+      "price": 1355.8211356831225,
+      "recorded_at": "2025-09-24T00:20:55.301Z"
+    },
+    {
+      "id": 18,
+      "product_id": 1,
+      "price": 1393.1426926105994,
+      "recorded_at": "2025-09-25T00:20:55.301Z"
+    },
+    {
+      "id": 19,
+      "product_id": 1,
+      "price": 1376.2039992581704,
+      "recorded_at": "2025-09-26T00:20:55.301Z"
+    },
+    {
+      "id": 20,
+      "product_id": 1,
+      "price": 1310.5890077487459,
+      "recorded_at": "2025-09-27T00:20:55.301Z"
+    },
+    {
+      "id": 21,
+      "product_id": 1,
+      "price": 1363.324983312765,
+      "recorded_at": "2025-09-28T00:20:55.301Z"
+    },
+    {
+      "id": 22,
+      "product_id": 1,
+      "price": 1394.988899577191,
+      "recorded_at": "2025-09-29T00:20:55.301Z"
+    },
+    {
+      "id": 23,
+      "product_id": 1,
+      "price": 1352.854644968255,
+      "recorded_at": "2025-09-30T00:20:55.301Z"
+    },
+    {
+      "id": 24,
+      "product_id": 1,
+      "price": 1351.2716425007147,
+      "recorded_at": "2025-10-01T00:20:55.301Z"
+    },
+    {
+      "id": 25,
+      "product_id": 1,
+      "price": 1334.87930898088,
+      "recorded_at": "2025-10-02T00:20:55.301Z"
+    },
+    {
+      "id": 26,
+      "product_id": 1,
+      "price": 1302.075708046877,
+      "recorded_at": "2025-10-03T00:20:55.301Z"
+    },
+    {
+      "id": 27,
+      "product_id": 1,
+      "price": 1250.589084680902,
+      "recorded_at": "2025-10-04T00:20:55.301Z"
+    },
+    {
+      "id": 28,
+      "product_id": 1,
+      "price": 1354.3090725060756,
+      "recorded_at": "2025-10-05T00:20:55.301Z"
+    },
+    {
+      "id": 29,
+      "product_id": 1,
+      "price": 1248.1696913695905,
+      "recorded_at": "2025-10-06T00:20:55.301Z"
+    },
+    {
+      "id": 30,
+      "product_id": 1,
+      "price": 1292.817619518173,
+      "recorded_at": "2025-10-07T00:20:55.301Z"
+    },
+    {
+      "id": 31,
+      "product_id": 1,
+      "price": 1310.7767664384603,
+      "recorded_at": "2025-10-08T00:20:55.301Z"
+    },
+    {
+      "id": 32,
+      "product_id": 2,
+      "price": 1860.9831875999228,
+      "recorded_at": "2025-09-08T00:20:55.301Z"
+    },
+    {
+      "id": 33,
+      "product_id": 2,
+      "price": 1976.042549715728,
+      "recorded_at": "2025-09-09T00:20:55.301Z"
+    },
+    {
+      "id": 34,
+      "product_id": 2,
+      "price": 1867.5773512204066,
+      "recorded_at": "2025-09-10T00:20:55.301Z"
+    },
+    {
+      "id": 35,
+      "product_id": 2,
+      "price": 1822.1622047524438,
+      "recorded_at": "2025-09-11T00:20:55.301Z"
+    },
+    {
+      "id": 36,
+      "product_id": 2,
+      "price": 1975.8492050507225,
+      "recorded_at": "2025-09-12T00:20:55.301Z"
+    },
+    {
+      "id": 37,
+      "product_id": 2,
+      "price": 1867.1708876582018,
+      "recorded_at": "2025-09-13T00:20:55.301Z"
+    },
+    {
+      "id": 38,
+      "product_id": 2,
+      "price": 1857.33994388637,
+      "recorded_at": "2025-09-14T00:20:55.301Z"
+    },
+    {
+      "id": 39,
+      "product_id": 2,
+      "price": 1962.1174667851528,
+      "recorded_at": "2025-09-15T00:20:55.301Z"
+    },
+    {
+      "id": 40,
+      "product_id": 2,
+      "price": 1937.9425473783494,
+      "recorded_at": "2025-09-16T00:20:55.301Z"
+    },
+    {
+      "id": 41,
+      "product_id": 2,
+      "price": 1845.0578891263135,
+      "recorded_at": "2025-09-17T00:20:55.301Z"
+    },
+    {
+      "id": 42,
+      "product_id": 2,
+      "price": 1939.6597100241652,
+      "recorded_at": "2025-09-18T00:20:55.301Z"
+    },
+    {
+      "id": 43,
+      "product_id": 2,
+      "price": 1923.9884055859754,
+      "recorded_at": "2025-09-19T00:20:55.301Z"
+    },
+    {
+      "id": 44,
+      "product_id": 2,
+      "price": 1805.0018962402594,
+      "recorded_at": "2025-09-20T00:20:55.301Z"
+    },
+    {
+      "id": 45,
+      "product_id": 2,
+      "price": 1978.3020033216774,
+      "recorded_at": "2025-09-21T00:20:55.301Z"
+    },
+    {
+      "id": 46,
+      "product_id": 2,
+      "price": 1954.6671086446427,
+      "recorded_at": "2025-09-22T00:20:55.301Z"
+    },
+    {
+      "id": 47,
+      "product_id": 2,
+      "price": 1996.8449454790773,
+      "recorded_at": "2025-09-23T00:20:55.301Z"
+    },
+    {
+      "id": 48,
+      "product_id": 2,
+      "price": 1889.704701176985,
+      "recorded_at": "2025-09-24T00:20:55.301Z"
+    },
+    {
+      "id": 49,
+      "product_id": 2,
+      "price": 1813.0347292347078,
+      "recorded_at": "2025-09-25T00:20:55.301Z"
+    },
+    {
+      "id": 50,
+      "product_id": 2,
+      "price": 1814.8648026629,
+      "recorded_at": "2025-09-26T00:20:55.301Z"
+    },
+    {
+      "id": 51,
+      "product_id": 2,
+      "price": 1922.9869172592792,
+      "recorded_at": "2025-09-27T00:20:55.301Z"
+    },
+    {
+      "id": 52,
+      "product_id": 2,
+      "price": 1803.1887557645632,
+      "recorded_at": "2025-09-28T00:20:55.301Z"
+    },
+    {
+      "id": 53,
+      "product_id": 2,
+      "price": 1876.960553020674,
+      "recorded_at": "2025-09-29T00:20:55.301Z"
+    },
+    {
+      "id": 54,
+      "product_id": 2,
+      "price": 1815.1988751936522,
+      "recorded_at": "2025-09-30T00:20:55.301Z"
+    },
+    {
+      "id": 55,
+      "product_id": 2,
+      "price": 1985.9110874917023,
+      "recorded_at": "2025-10-01T00:20:55.301Z"
+    },
+    {
+      "id": 56,
+      "product_id": 2,
+      "price": 1870.7763245239535,
+      "recorded_at": "2025-10-02T00:20:55.301Z"
+    },
+    {
+      "id": 57,
+      "product_id": 2,
+      "price": 1846.9959762983237,
+      "recorded_at": "2025-10-03T00:20:55.301Z"
+    },
+    {
+      "id": 58,
+      "product_id": 2,
+      "price": 1987.217428806074,
+      "recorded_at": "2025-10-04T00:20:55.301Z"
+    },
+    {
+      "id": 59,
+      "product_id": 2,
+      "price": 1921.2771380803156,
+      "recorded_at": "2025-10-05T00:20:55.301Z"
+    },
+    {
+      "id": 60,
+      "product_id": 2,
+      "price": 1997.506215620213,
+      "recorded_at": "2025-10-06T00:20:55.301Z"
+    },
+    {
+      "id": 61,
+      "product_id": 2,
+      "price": 1866.8288890454312,
+      "recorded_at": "2025-10-07T00:20:55.301Z"
+    },
+    {
+      "id": 62,
+      "product_id": 2,
+      "price": 1947.367445360749,
+      "recorded_at": "2025-10-08T00:20:55.301Z"
+    },
+    {
+      "id": 63,
+      "product_id": 3,
+      "price": 930.8909625244306,
+      "recorded_at": "2025-09-08T00:20:55.301Z"
+    },
+    {
+      "id": 64,
+      "product_id": 3,
+      "price": 833.1172409581905,
+      "recorded_at": "2025-09-09T00:20:55.301Z"
+    },
+    {
+      "id": 65,
+      "product_id": 3,
+      "price": 862.506698888305,
+      "recorded_at": "2025-09-10T00:20:55.301Z"
+    },
+    {
+      "id": 66,
+      "product_id": 3,
+      "price": 804.0705634659154,
+      "recorded_at": "2025-09-11T00:20:55.301Z"
+    },
+    {
+      "id": 67,
+      "product_id": 3,
+      "price": 925.7381088663323,
+      "recorded_at": "2025-09-12T00:20:55.301Z"
+    },
+    {
+      "id": 68,
+      "product_id": 3,
+      "price": 971.611167508689,
+      "recorded_at": "2025-09-13T00:20:55.301Z"
+    },
+    {
+      "id": 69,
+      "product_id": 3,
+      "price": 907.6168183631036,
+      "recorded_at": "2025-09-14T00:20:55.301Z"
+    },
+    {
+      "id": 70,
+      "product_id": 3,
+      "price": 952.5608810563417,
+      "recorded_at": "2025-09-15T00:20:55.301Z"
+    },
+    {
+      "id": 71,
+      "product_id": 3,
+      "price": 801.1491505211003,
+      "recorded_at": "2025-09-16T00:20:55.301Z"
+    },
+    {
+      "id": 72,
+      "product_id": 3,
+      "price": 896.2569783304987,
+      "recorded_at": "2025-09-17T00:20:55.301Z"
+    },
+    {
+      "id": 73,
+      "product_id": 3,
+      "price": 806.4830545211812,
+      "recorded_at": "2025-09-18T00:20:55.301Z"
+    },
+    {
+      "id": 74,
+      "product_id": 3,
+      "price": 834.9828468222665,
+      "recorded_at": "2025-09-19T00:20:55.301Z"
+    },
+    {
+      "id": 75,
+      "product_id": 3,
+      "price": 880.5012424801998,
+      "recorded_at": "2025-09-20T00:20:55.301Z"
+    },
+    {
+      "id": 76,
+      "product_id": 3,
+      "price": 836.5430584989884,
+      "recorded_at": "2025-09-21T00:20:55.301Z"
+    },
+    {
+      "id": 77,
+      "product_id": 3,
+      "price": 807.649965757364,
+      "recorded_at": "2025-09-22T00:20:55.301Z"
+    },
+    {
+      "id": 78,
+      "product_id": 3,
+      "price": 882.7929706125609,
+      "recorded_at": "2025-09-23T00:20:55.301Z"
+    },
+    {
+      "id": 79,
+      "product_id": 3,
+      "price": 800.8519875794932,
+      "recorded_at": "2025-09-24T00:20:55.301Z"
+    },
+    {
+      "id": 80,
+      "product_id": 3,
+      "price": 876.4045621248279,
+      "recorded_at": "2025-09-25T00:20:55.301Z"
+    },
+    {
+      "id": 81,
+      "product_id": 3,
+      "price": 890.362039701058,
+      "recorded_at": "2025-09-26T00:20:55.301Z"
+    },
+    {
+      "id": 82,
+      "product_id": 3,
+      "price": 826.4908735970205,
+      "recorded_at": "2025-09-27T00:20:55.301Z"
+    },
+    {
+      "id": 83,
+      "product_id": 3,
+      "price": 925.7349614534843,
+      "recorded_at": "2025-09-28T00:20:55.301Z"
+    },
+    {
+      "id": 84,
+      "product_id": 3,
+      "price": 979.1812410651888,
+      "recorded_at": "2025-09-29T00:20:55.301Z"
+    },
+    {
+      "id": 85,
+      "product_id": 3,
+      "price": 846.2693468110408,
+      "recorded_at": "2025-09-30T00:20:55.301Z"
+    },
+    {
+      "id": 86,
+      "product_id": 3,
+      "price": 860.5604445298729,
+      "recorded_at": "2025-10-01T00:20:55.301Z"
+    },
+    {
+      "id": 87,
+      "product_id": 3,
+      "price": 927.7440167085095,
+      "recorded_at": "2025-10-02T00:20:55.301Z"
+    },
+    {
+      "id": 88,
+      "product_id": 3,
+      "price": 999.6538791229963,
+      "recorded_at": "2025-10-03T00:20:55.301Z"
+    },
+    {
+      "id": 89,
+      "product_id": 3,
+      "price": 939.740789009151,
+      "recorded_at": "2025-10-04T00:20:55.301Z"
+    },
+    {
+      "id": 90,
+      "product_id": 3,
+      "price": 974.3710789911581,
+      "recorded_at": "2025-10-05T00:20:55.301Z"
+    },
+    {
+      "id": 91,
+      "product_id": 3,
+      "price": 980.7333018975547,
+      "recorded_at": "2025-10-06T00:20:55.301Z"
+    },
+    {
+      "id": 92,
+      "product_id": 3,
+      "price": 835.0075876862666,
+      "recorded_at": "2025-10-07T00:20:55.301Z"
+    },
+    {
+      "id": 93,
+      "product_id": 3,
+      "price": 894.7733943041098,
+      "recorded_at": "2025-10-08T00:20:55.301Z"
+    },
+    {
+      "id": 94,
+      "product_id": 4,
+      "price": 896.6583073188972,
+      "recorded_at": "2025-09-08T00:20:55.301Z"
+    },
+    {
+      "id": 95,
+      "product_id": 4,
+      "price": 861.7063013731129,
+      "recorded_at": "2025-09-09T00:20:55.301Z"
+    },
+    {
+      "id": 96,
+      "product_id": 4,
+      "price": 886.6449458036316,
+      "recorded_at": "2025-09-10T00:20:55.301Z"
+    },
+    {
+      "id": 97,
+      "product_id": 4,
+      "price": 808.4411200684435,
+      "recorded_at": "2025-09-11T00:20:55.301Z"
+    },
+    {
+      "id": 98,
+      "product_id": 4,
+      "price": 850.9824565905117,
+      "recorded_at": "2025-09-12T00:20:55.301Z"
+    },
+    {
+      "id": 99,
+      "product_id": 4,
+      "price": 826.83986384501,
+      "recorded_at": "2025-09-13T00:20:55.301Z"
+    },
+    {
+      "id": 100,
+      "product_id": 4,
+      "price": 748.338411822331,
+      "recorded_at": "2025-09-14T00:20:55.301Z"
+    },
+    {
+      "id": 101,
+      "product_id": 4,
+      "price": 719.7097800973067,
+      "recorded_at": "2025-09-15T00:20:55.301Z"
+    },
+    {
+      "id": 102,
+      "product_id": 4,
+      "price": 805.5033018473534,
+      "recorded_at": "2025-09-16T00:20:55.301Z"
+    },
+    {
+      "id": 103,
+      "product_id": 4,
+      "price": 793.7650315508804,
+      "recorded_at": "2025-09-17T00:20:55.301Z"
+    },
+    {
+      "id": 104,
+      "product_id": 4,
+      "price": 811.8116380620253,
+      "recorded_at": "2025-09-18T00:20:55.301Z"
+    },
+    {
+      "id": 105,
+      "product_id": 4,
+      "price": 713.5930173164063,
+      "recorded_at": "2025-09-19T00:20:55.301Z"
+    },
+    {
+      "id": 106,
+      "product_id": 4,
+      "price": 837.1178093948098,
+      "recorded_at": "2025-09-20T00:20:55.301Z"
+    },
+    {
+      "id": 107,
+      "product_id": 4,
+      "price": 813.3568228937277,
+      "recorded_at": "2025-09-21T00:20:55.301Z"
+    },
+    {
+      "id": 108,
+      "product_id": 4,
+      "price": 892.4739922209583,
+      "recorded_at": "2025-09-22T00:20:55.301Z"
+    },
+    {
+      "id": 109,
+      "product_id": 4,
+      "price": 834.5103589017726,
+      "recorded_at": "2025-09-23T00:20:55.301Z"
+    },
+    {
+      "id": 110,
+      "product_id": 4,
+      "price": 731.8193916947168,
+      "recorded_at": "2025-09-24T00:20:55.301Z"
+    },
+    {
+      "id": 111,
+      "product_id": 4,
+      "price": 829.9666572938004,
+      "recorded_at": "2025-09-25T00:20:55.301Z"
+    },
+    {
+      "id": 112,
+      "product_id": 4,
+      "price": 740.4790475038634,
+      "recorded_at": "2025-09-26T00:20:55.301Z"
+    },
+    {
+      "id": 113,
+      "product_id": 4,
+      "price": 722.6645255786297,
+      "recorded_at": "2025-09-27T00:20:55.301Z"
+    },
+    {
+      "id": 114,
+      "product_id": 4,
+      "price": 825.5257398160699,
+      "recorded_at": "2025-09-28T00:20:55.301Z"
+    },
+    {
+      "id": 115,
+      "product_id": 4,
+      "price": 787.8141015365766,
+      "recorded_at": "2025-09-29T00:20:55.301Z"
+    },
+    {
+      "id": 116,
+      "product_id": 4,
+      "price": 723.1617062579966,
+      "recorded_at": "2025-09-30T00:20:55.301Z"
+    },
+    {
+      "id": 117,
+      "product_id": 4,
+      "price": 809.3105904751033,
+      "recorded_at": "2025-10-01T00:20:55.301Z"
+    },
+    {
+      "id": 118,
+      "product_id": 4,
+      "price": 751.7613505785323,
+      "recorded_at": "2025-10-02T00:20:55.301Z"
+    },
+    {
+      "id": 119,
+      "product_id": 4,
+      "price": 839.4145739897149,
+      "recorded_at": "2025-10-03T00:20:55.301Z"
+    },
+    {
+      "id": 120,
+      "product_id": 4,
+      "price": 713.8596880961599,
+      "recorded_at": "2025-10-04T00:20:55.301Z"
+    },
+    {
+      "id": 121,
+      "product_id": 4,
+      "price": 864.1322616012365,
+      "recorded_at": "2025-10-05T00:20:55.301Z"
+    },
+    {
+      "id": 122,
+      "product_id": 4,
+      "price": 887.3337445692142,
+      "recorded_at": "2025-10-06T00:20:55.301Z"
+    },
+    {
+      "id": 123,
+      "product_id": 4,
+      "price": 880.2670103414728,
+      "recorded_at": "2025-10-07T00:20:55.301Z"
+    },
+    {
+      "id": 124,
+      "product_id": 4,
+      "price": 810.013773261293,
+      "recorded_at": "2025-10-08T00:20:55.301Z"
+    },
+    {
+      "id": 125,
+      "product_id": 5,
+      "price": 723.9121800625621,
+      "recorded_at": "2025-09-08T00:20:55.301Z"
+    },
+    {
+      "id": 126,
+      "product_id": 5,
+      "price": 784.0217005079869,
+      "recorded_at": "2025-09-09T00:20:55.301Z"
+    },
+    {
+      "id": 127,
+      "product_id": 5,
+      "price": 612.752150659018,
+      "recorded_at": "2025-09-10T00:20:55.301Z"
+    },
+    {
+      "id": 128,
+      "product_id": 5,
+      "price": 753.7858203821442,
+      "recorded_at": "2025-09-11T00:20:55.301Z"
+    },
+    {
+      "id": 129,
+      "product_id": 5,
+      "price": 604.305959116288,
+      "recorded_at": "2025-09-12T00:20:55.301Z"
+    },
+    {
+      "id": 130,
+      "product_id": 5,
+      "price": 673.9955736681376,
+      "recorded_at": "2025-09-13T00:20:55.301Z"
+    },
+    {
+      "id": 131,
+      "product_id": 5,
+      "price": 604.1465029351782,
+      "recorded_at": "2025-09-14T00:20:55.301Z"
+    },
+    {
+      "id": 132,
+      "product_id": 5,
+      "price": 647.7627508922342,
+      "recorded_at": "2025-09-15T00:20:55.301Z"
+    },
+    {
+      "id": 133,
+      "product_id": 5,
+      "price": 698.4611712689102,
+      "recorded_at": "2025-09-16T00:20:55.301Z"
+    },
+    {
+      "id": 134,
+      "product_id": 5,
+      "price": 644.9097167830096,
+      "recorded_at": "2025-09-17T00:20:55.301Z"
+    },
+    {
+      "id": 135,
+      "product_id": 5,
+      "price": 689.477605355381,
+      "recorded_at": "2025-09-18T00:20:55.301Z"
+    },
+    {
+      "id": 136,
+      "product_id": 5,
+      "price": 650.8108046641207,
+      "recorded_at": "2025-09-19T00:20:55.301Z"
+    },
+    {
+      "id": 137,
+      "product_id": 5,
+      "price": 664.335345073908,
+      "recorded_at": "2025-09-20T00:20:55.301Z"
+    },
+    {
+      "id": 138,
+      "product_id": 5,
+      "price": 615.649404486029,
+      "recorded_at": "2025-09-21T00:20:55.301Z"
+    },
+    {
+      "id": 139,
+      "product_id": 5,
+      "price": 736.4127511719181,
+      "recorded_at": "2025-09-22T00:20:55.301Z"
+    },
+    {
+      "id": 140,
+      "product_id": 5,
+      "price": 701.9043157548837,
+      "recorded_at": "2025-09-23T00:20:55.301Z"
+    },
+    {
+      "id": 141,
+      "product_id": 5,
+      "price": 790.3192148793473,
+      "recorded_at": "2025-09-24T00:20:55.301Z"
+    },
+    {
+      "id": 142,
+      "product_id": 5,
+      "price": 641.0754165888815,
+      "recorded_at": "2025-09-25T00:20:55.301Z"
+    },
+    {
+      "id": 143,
+      "product_id": 5,
+      "price": 636.6840954693823,
+      "recorded_at": "2025-09-26T00:20:55.301Z"
+    },
+    {
+      "id": 144,
+      "product_id": 5,
+      "price": 727.9407333092128,
+      "recorded_at": "2025-09-27T00:20:55.301Z"
+    },
+    {
+      "id": 145,
+      "product_id": 5,
+      "price": 788.3560432105911,
+      "recorded_at": "2025-09-28T00:20:55.301Z"
+    },
+    {
+      "id": 146,
+      "product_id": 5,
+      "price": 692.6469734019076,
+      "recorded_at": "2025-09-29T00:20:55.301Z"
+    },
+    {
+      "id": 147,
+      "product_id": 5,
+      "price": 777.6211729905325,
+      "recorded_at": "2025-09-30T00:20:55.301Z"
+    },
+    {
+      "id": 148,
+      "product_id": 5,
+      "price": 707.7132387053107,
+      "recorded_at": "2025-10-01T00:20:55.301Z"
+    },
+    {
+      "id": 149,
+      "product_id": 5,
+      "price": 788.2029812924102,
+      "recorded_at": "2025-10-02T00:20:55.301Z"
+    },
+    {
+      "id": 150,
+      "product_id": 5,
+      "price": 690.5769971003335,
+      "recorded_at": "2025-10-03T00:20:55.301Z"
+    },
+    {
+      "id": 151,
+      "product_id": 5,
+      "price": 703.7630462668019,
+      "recorded_at": "2025-10-04T00:20:55.301Z"
+    },
+    {
+      "id": 152,
+      "product_id": 5,
+      "price": 623.12437263766,
+      "recorded_at": "2025-10-05T00:20:55.301Z"
+    },
+    {
+      "id": 153,
+      "product_id": 5,
+      "price": 753.0723553660351,
+      "recorded_at": "2025-10-06T00:20:55.301Z"
+    },
+    {
+      "id": 154,
+      "product_id": 5,
+      "price": 735.5388646711428,
+      "recorded_at": "2025-10-07T00:20:55.301Z"
+    },
+    {
+      "id": 155,
+      "product_id": 5,
+      "price": 617.5522575015434,
+      "recorded_at": "2025-10-08T00:20:55.301Z"
+    },
+    {
+      "id": 156,
+      "product_id": 6,
+      "price": 389.1033615669296,
+      "recorded_at": "2025-09-08T00:20:55.301Z"
+    },
+    {
+      "id": 157,
+      "product_id": 6,
+      "price": 267.9819886801273,
+      "recorded_at": "2025-09-09T00:20:55.301Z"
+    },
+    {
+      "id": 158,
+      "product_id": 6,
+      "price": 313.604945530658,
+      "recorded_at": "2025-09-10T00:20:55.301Z"
+    },
+    {
+      "id": 159,
+      "product_id": 6,
+      "price": 334.45272411023416,
+      "recorded_at": "2025-09-11T00:20:55.301Z"
+    },
+    {
+      "id": 160,
+      "product_id": 6,
+      "price": 374.60473671145587,
+      "recorded_at": "2025-09-12T00:20:55.301Z"
+    },
+    {
+      "id": 161,
+      "product_id": 6,
+      "price": 302.26095945352154,
+      "recorded_at": "2025-09-13T00:20:55.301Z"
+    },
+    {
+      "id": 162,
+      "product_id": 6,
+      "price": 249.99753676711515,
+      "recorded_at": "2025-09-14T00:20:55.301Z"
+    },
+    {
+      "id": 163,
+      "product_id": 6,
+      "price": 295.42778232880664,
+      "recorded_at": "2025-09-15T00:20:55.301Z"
+    },
+    {
+      "id": 164,
+      "product_id": 6,
+      "price": 276.9304731984465,
+      "recorded_at": "2025-09-16T00:20:55.301Z"
+    },
+    {
+      "id": 165,
+      "product_id": 6,
+      "price": 362.11882621494533,
+      "recorded_at": "2025-09-17T00:20:55.301Z"
+    },
+    {
+      "id": 166,
+      "product_id": 6,
+      "price": 332.6944729264484,
+      "recorded_at": "2025-09-18T00:20:55.301Z"
+    },
+    {
+      "id": 167,
+      "product_id": 6,
+      "price": 256.87248114519036,
+      "recorded_at": "2025-09-19T00:20:55.301Z"
+    },
+    {
+      "id": 168,
+      "product_id": 6,
+      "price": 351.285641132726,
+      "recorded_at": "2025-09-20T00:20:55.301Z"
+    },
+    {
+      "id": 169,
+      "product_id": 6,
+      "price": 379.56209169313195,
+      "recorded_at": "2025-09-21T00:20:55.301Z"
+    },
+    {
+      "id": 170,
+      "product_id": 6,
+      "price": 378.9590197817025,
+      "recorded_at": "2025-09-22T00:20:55.301Z"
+    },
+    {
+      "id": 171,
+      "product_id": 6,
+      "price": 301.31573856856767,
+      "recorded_at": "2025-09-23T00:20:55.301Z"
+    },
+    {
+      "id": 172,
+      "product_id": 6,
+      "price": 253.44170803403603,
+      "recorded_at": "2025-09-24T00:20:55.301Z"
+    },
+    {
+      "id": 173,
+      "product_id": 6,
+      "price": 296.1916521932537,
+      "recorded_at": "2025-09-25T00:20:55.301Z"
+    },
+    {
+      "id": 174,
+      "product_id": 6,
+      "price": 227.59880255321002,
+      "recorded_at": "2025-09-26T00:20:55.301Z"
+    },
+    {
+      "id": 175,
+      "product_id": 6,
+      "price": 305.9276686738841,
+      "recorded_at": "2025-09-27T00:20:55.301Z"
+    },
+    {
+      "id": 176,
+      "product_id": 6,
+      "price": 242.35432490538233,
+      "recorded_at": "2025-09-28T00:20:55.301Z"
+    },
+    {
+      "id": 177,
+      "product_id": 6,
+      "price": 276.1976094905693,
+      "recorded_at": "2025-09-29T00:20:55.301Z"
+    },
+    {
+      "id": 178,
+      "product_id": 6,
+      "price": 340.59418347772066,
+      "recorded_at": "2025-09-30T00:20:55.301Z"
+    },
+    {
+      "id": 179,
+      "product_id": 6,
+      "price": 335.49323238715056,
+      "recorded_at": "2025-10-01T00:20:55.301Z"
+    },
+    {
+      "id": 180,
+      "product_id": 6,
+      "price": 333.3852117909138,
+      "recorded_at": "2025-10-02T00:20:55.301Z"
+    },
+    {
+      "id": 181,
+      "product_id": 6,
+      "price": 207.08660191575132,
+      "recorded_at": "2025-10-03T00:20:55.301Z"
+    },
+    {
+      "id": 182,
+      "product_id": 6,
+      "price": 331.0561796858975,
+      "recorded_at": "2025-10-04T00:20:55.301Z"
+    },
+    {
+      "id": 183,
+      "product_id": 6,
+      "price": 361.37058605421515,
+      "recorded_at": "2025-10-05T00:20:55.301Z"
+    },
+    {
+      "id": 184,
+      "product_id": 6,
+      "price": 301.20218942802774,
+      "recorded_at": "2025-10-06T00:20:55.301Z"
+    },
+    {
+      "id": 185,
+      "product_id": 6,
+      "price": 337.32625121766046,
+      "recorded_at": "2025-10-07T00:20:55.301Z"
+    },
+    {
+      "id": 186,
+      "product_id": 6,
+      "price": 334.33592538434925,
+      "recorded_at": "2025-10-08T00:20:55.301Z"
+    }
+  ],
+  "alerts": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "product_id": 6,
+      "target_price": 100,
+      "active": true,
+      "created_at": "2025-10-31T11:31:26.398Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "product_id": 1,
+      "target_price": 1000,
+      "active": true,
+      "created_at": "2025-10-31T11:43:33.903Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "product_id": 2,
+      "status": "confirmed",
+      "created_at": "2025-10-31T11:30:39.693Z"
+    }
+  ]
+}
